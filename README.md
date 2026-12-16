@@ -71,75 +71,185 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "location": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "heading": "string",
+  "location": "LAX",
+  "url": "https://www.kayak.com/Cheap-Los-Angeles-Car-Rentals.16078.cars.ksp",
+  "canonical_url": "https://www.kayak.com/Cheap-Los-Angeles-Car-Rentals.16078.cars.ksp",
+  "heading": "Los Angeles car rentals from $11/day",
   "base_offer": {
-    "name": "string",
-    "lowest_price": 0.0,
+    "name": "Car rentals in Los Angeles",
+    "lowest_price": 11.390000343322754,
     "currency": "USD"
   },
-  "market_stats": {},
-  "total_car_deals": 0,
+  "market_stats": {
+    "small_cars_range": "$28 - $41",
+    "all_car_types_range": "$60 - $81",
+    "most_popular_agency": "Ace",
+    "most_popular_car_type": "Medium",
+    "average_price": "$31/day",
+    "good_deal": "$23/day"
+  },
+  "total_car_deals": 12,
   "car_deals": [
     {
-      "agency": "string",
-      "vehicle_class": "string",
-      "model": "string",
-      "price_per_day": "string",
-      "total_price": "string",
-      "specs": [
-        "string"
-      ],
-      "freebies": [
-        "string"
-      ],
-      "rating": "string",
-      "logo_url": "https://example.com/...",
-      "booking_url": "https://example.com/..."
+      "model": "Toyota Yaris",
+      "category": "Small",
+      "passengers": "2",
+      "bags": "2",
+      "doors": "4-5",
+      "price": "$11/day",
+      "agency": "mexrentacar"
+    },
+    {
+      "model": "Mazda Mazda2",
+      "category": "Small",
+      "passengers": "4",
+      "bags": "2",
+      "doors": "2/4",
+      "price": "$13/day",
+      "agency": "zoomrentals"
+    },
+    {
+      "model": "Nissan Versa",
+      "category": "Medium",
+      "passengers": "5",
+      "bags": "3",
+      "doors": "2/4",
+      "price": "$13/day",
+      "agency": "zoomrentals"
     }
   ],
   "vehicle_type_comparison": [
     {
-      "type": "string",
-      "price": "string",
-      "popular_model": "string"
+      "category_question": "How much does it cost to rent a small car in Los Angeles?",
+      "summary": "Small car rentals in Los Angeles typically cost around $36 per day. The best time to book is January, when prices average $28 per day which is about 23% less than the yearly average. Small cars are usually 48% cheaper than the average rental in Los Angeles, making them ideal for budget-conscious travelers."
+    },
+    {
+      "category_question": "How much does it cost to rent a medium car in Los Angeles?",
+      "summary": "Medium car rentals in Los Angeles typically cost around $69 per day. The best time to book is November, when prices average $56 per day which is about 19% less than the yearly average. Medium cars are usually the same price as an average rental in Los Angeles."
+    },
+    {
+      "category_question": "How much does it cost to rent a large car in Los Angeles?",
+      "summary": "Large car rentals in Los Angeles typically cost around $60 per day. The best time to book is January, when prices average $50 per day which is about 17% less than the yearly average. Large cars can be 14% cheaper than the average rental in Los Angeles, offering more comfort for longer trips at a valuable price."
     }
   ],
   "insights_and_trends": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "How far in advance should you book a rental car in Los Angeles?",
+      "answer": "You should book your rental car in Los Angeles around 7 days before your trip in order to get a below-average price."
+    },
+    {
+      "question": "What is the cheapest car rental company in Los Angeles?",
+      "answer": "In the past 72 hours, the cheapest rental cars were found at Fox ($12/day), Europcar ($12/day) and Zoom Rent A Car ($13/day). The cheapest rental car price was found at Fox, 5500 W Century Boulevard (8.3 mi from city center)."
+    },
+    {
+      "question": "What is the most popular rental car in Los Angeles?",
+      "answer": "Rentals in the SUV category (Chevrolet Tahoe or similar) are the most popular option in Los Angeles, costing $80/day on average. Some users have found deals as low as $31/day."
     }
   ],
-  "total_agencies": 0,
+  "total_agencies": 78,
   "rental_agencies": [
     {
-      "name": "string",
-      "rating_score": "string",
-      "rating_label": "string",
-      "review_summary": "string",
-      "category_scores": {},
-      "location_count": 0,
+      "name": "Hertz",
+      "rating_score": "5.5",
+      "rating_label": "Fair",
+      "review_summary": "Read 228 reviews",
+      "category_scores": {
+        "cleanliness": "6.7",
+        "comfort": "6.6",
+        "pick_up_drop_off": "5.5",
+        "value_for_money": "5.9"
+      },
+      "location_count": 24,
       "branches": [
         {
-          "street": "string",
-          "postal_code": "string",
-          "city": "string",
-          "country": "string",
-          "telephone": "string"
+          "street": "10170 Mason Ave.",
+          "postal_code": "91311",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        },
+        {
+          "street": "10603 Venice Blvd",
+          "postal_code": "90034",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        }
+      ]
+    },
+    {
+      "name": "Avis",
+      "rating_score": "5.4",
+      "rating_label": "Fair",
+      "review_summary": "Read 126 reviews",
+      "category_scores": {
+        "cleanliness": "6.5",
+        "comfort": "6.6",
+        "pick_up_drop_off": "5.4",
+        "value_for_money": "5.8"
+      },
+      "location_count": 12,
+      "branches": [
+        {
+          "street": "11656 Ventura Boulevard",
+          "postal_code": "91604",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        },
+        {
+          "street": "11901 Santa Monica Boulevard",
+          "postal_code": "90025",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        }
+      ]
+    },
+    {
+      "name": "Budget",
+      "rating_score": "5.2",
+      "rating_label": "Fair",
+      "review_summary": "Read 265 reviews",
+      "category_scores": {
+        "cleanliness": "6.4",
+        "comfort": "6.4",
+        "pick_up_drop_off": "5.3",
+        "value_for_money": "5.5"
+      },
+      "location_count": 13,
+      "branches": [
+        {
+          "street": "11656 Ventura Boulevard",
+          "postal_code": "91604",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
+        },
+        {
+          "street": "11901 Santa Monica Boulevard",
+          "postal_code": "90025",
+          "city": "Los Angeles",
+          "country": "United States",
+          "telephone": "+1 555-0100"
         }
       ]
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "How much does it cost to rent a car in Los Angeles?",
+      "answer": "On average a rental car in Los Angeles costs $31 per day. But prices differ between operators and you can save money through a price comparison of car rental deals from different agencies. The cheapest price for a car rental in Los Angeles found in the last 2 weeks is $15."
+    },
+    {
+      "question": "Which car rental companies are at Los Angeles airport (LAX)?",
+      "answer": "Car rental companies onsite at Los Angeles airport include Ace, Midway, Economy Rent a Car, MEXRENTACAR, FlexWays, Priceless, NextCar, U-Save, Routes Car & Truck Rentals and EL8 Luxury Car Rental."
+    },
+    {
+      "question": "Which car rental companies will pick you up at Los Angeles airport (LAX)?",
+      "answer": "Car rental companies that offer shuttle or pick-up services from Los Angeles airport to off-airport locations include Midway, Economy Rent a Car, Priceless, U-Save, Advantage, Budget, Avis, Thrifty, NU Car, and Sixt."
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -184,81 +294,106 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "origin": "string",
-  "destination": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "heading": "string",
-  "route_stats": {},
+  "query": "JFK-LAX",
+  "origin": "JFK",
+  "destination": "LAX",
+  "url": "https://www.kayak.com/flight-routes/JFK/LAX",
+  "canonical_url": "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Los-Angeles-LAX",
+  "heading": "$179 - Find Cheap Flights from New York John F Kennedy Airport to Los Angeles - Compare and Save",
+  "route_stats": {
+    "low_season": "October",
+    "high_season": "July",
+    "cheapest_flight": "$179"
+  },
   "direct_airlines": [
-    "string"
+    "JetBlue",
+    "American Airlines",
+    "Delta"
   ],
   "airline_matched": false,
   "total_deals": 0,
-  "primary_flight": {
-    "deal_type": "string",
-    "dates": "string",
-    "airline": "string",
-    "price": "string",
-    "legs": [
-      {
-        "times": "string",
-        "route": "string",
-        "duration": "string",
-        "stops": "string"
-      }
-    ]
-  },
+  "primary_flight": null,
   "booking_contact": {
-    "airline": "string",
-    "official_website": "string",
-    "booking_url": "https://example.com/...",
-    "customer_support": "string"
+    "airline": "JetBlue",
+    "official_website": "https://www.google.com/search?q=JetBlue+official+website",
+    "booking_url": "https://www.google.com/search?q=Book+JetBlue+flight",
+    "customer_support": "Check official airline website"
   },
-  "deals": [
-    {
-      "deal_type": "string",
-      "dates": "string",
-      "airline": "string",
-      "price": "string",
-      "legs": [
-        {
-          "times": "string",
-          "route": "string",
-          "duration": "string",
-          "stops": "string"
-        }
-      ]
-    }
-  ],
+  "deals": [],
   "structured_flights": [
     {
-      "airline": "string",
-      "departure_time": "string",
-      "duration": "string",
-      "origin_airport": "string",
-      "origin_geo": {},
-      "destination_airport": "string",
-      "destination_geo": {},
-      "price": 0.0,
+      "airline": "American Airlines",
+      "departure_time": "21:30",
+      "duration": "6h 28m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_geo": {
+        "latitude": 40.63983,
+        "longitude": -73.77874,
+        "@type": "GeoCoordinates"
+      },
+      "destination_airport": "Los Angeles",
+      "destination_geo": {
+        "latitude": 33.9429372288584,
+        "longitude": -118.41034329101564,
+        "@type": "GeoCoordinates"
+      },
+      "price": 342,
+      "currency": "USD"
+    },
+    {
+      "airline": "American Airlines",
+      "departure_time": "09:10",
+      "duration": "6h 21m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_geo": {
+        "latitude": 40.63983,
+        "longitude": -73.77874,
+        "@type": "GeoCoordinates"
+      },
+      "destination_airport": "Los Angeles",
+      "destination_geo": {
+        "latitude": 33.9429372288584,
+        "longitude": -118.41034329101564,
+        "@type": "GeoCoordinates"
+      },
+      "price": 342,
+      "currency": "USD"
+    },
+    {
+      "airline": "JetBlue",
+      "departure_time": "06:00",
+      "duration": "6h 22m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_geo": {
+        "latitude": 40.63983,
+        "longitude": -73.77874,
+        "@type": "GeoCoordinates"
+      },
+      "destination_airport": "Los Angeles",
+      "destination_geo": {
+        "latitude": 33.9429372288584,
+        "longitude": -118.41034329101564,
+        "@type": "GeoCoordinates"
+      },
+      "price": 342,
       "currency": "USD"
     }
   ],
   "layover_and_delay_insights": [
     {
-      "question": "string",
-      "answer": "string"
-    }
-  ],
-  "faqs": [
+      "question": "How much is a round-trip flight from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "This analysis is based on the cheapest round-trip price found on KAYAK in the last 12 months by searching for a flight from New York John F Kennedy Intl Airport to Los Angeles departing in january. Round-trip flights from New York John F Kennedy Intl Airport to Los Angeles typically range from $349 to $568. The lowest price found in the past 5 days was $342, on American Airlines."
+    },
     {
-      "question": "string",
-      "answer": "string"
+      "question": "What's the cheapest day of the week to fly from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "Based on deals KAYAK users found in the last 12 months, Tuesday is the cheapest day of the week to fly from New York John F Kennedy Intl Airport to Los Angeles. It’s 3% cheaper than the average day, while Sunday is the most expensive, with prices 18% higher."
+    },
+    {
+      "question": "What’s the cheapest month to fly from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "KAYAK internal proprietary data takes all prices for each month over the last 12 months for round-trip flights from New York John F Kennedy Intl Airport to Los Angeles, removes the top 0.1% to account for outliers and then takes the median of all values for each month. •January is the cheapest month to fly from New York John F Kennedy Intl Airport to Los Angeles at $338 round-trip. •December…"
     }
   ],
-  "message": "string",
-  "error": "string",
+  "faqs": [],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -302,64 +437,103 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "origin": "string",
-  "destination": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "title": "string",
-  "heading": "string",
-  "base_offer": {
-    "name": "string",
-    "lowest_price": 0.0,
-    "currency": "USD",
-    "url": "https://example.com/..."
+  "origin": "JFK",
+  "destination": "LAX",
+  "url": "https://www.kayak.com/flight-routes/JFK/LAX",
+  "canonical_url": "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Los-Angeles-LAX",
+  "title": "$179 CHEAP FLIGHTS from New York JFK to Los Angeles (JFK - LAX) | KAYAK",
+  "heading": "$179 - Find Cheap Flights from New York John F Kennedy Airport to Los Angeles - Compare and Save",
+  "base_offer": {},
+  "cheapest_summary": {
+    "cheapest_round_trip": [
+      "$342",
+      "Typical prices: $349-$568",
+      "American Airlines",
+      "Sat 1/13",
+      "Fri 2/23"
+    ],
+    "nonstop_flights": [
+      "Every day",
+      "You can fly direct with",
+      "JetBlue, American Airlines and Delta",
+      ". Average duration is",
+      "6h 25m"
+    ]
   },
-  "cheapest_summary": {},
-  "route_stats": {},
+  "route_stats": {
+    "low_season": "October",
+    "high_season": "July",
+    "cheapest_flight": "$179"
+  },
   "total_deals": 0,
-  "deals": [
-    {
-      "deal_type": "string",
-      "dates": "string",
-      "airline": "string",
-      "price": "string",
-      "legs": [
-        {
-          "times": "string",
-          "route": "string",
-          "duration": "string",
-          "stops": "string"
-        }
-      ]
-    }
-  ],
+  "deals": [],
   "structured_flights": [
-    {}
+    {
+      "departure_time": "21:30",
+      "duration": "6h 28m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_iata": "JFK",
+      "destination_airport": "Los Angeles",
+      "destination_iata": "LAX",
+      "airline": "American Airlines",
+      "airline_iata": "AA",
+      "price": 342,
+      "currency": "USD"
+    },
+    {
+      "departure_time": "09:10",
+      "duration": "6h 21m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_iata": "JFK",
+      "destination_airport": "Los Angeles",
+      "destination_iata": "LAX",
+      "airline": "American Airlines",
+      "airline_iata": "AA",
+      "price": 342,
+      "currency": "USD"
+    },
+    {
+      "departure_time": "06:00",
+      "duration": "6h 22m",
+      "origin_airport": "New York John F Kennedy Intl",
+      "origin_iata": "JFK",
+      "destination_airport": "Los Angeles",
+      "destination_iata": "LAX",
+      "airline": "JetBlue",
+      "airline_iata": "B6",
+      "price": 342,
+      "currency": "USD"
+    }
   ],
   "trends_and_insights": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "How much is a round-trip flight from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "This analysis is based on the cheapest round-trip price found on KAYAK in the last 12 months by searching for a flight from New York John F Kennedy Intl Airport to Los Angeles departing in january. Round-trip flights from New York John F Kennedy Intl Airport to Los Angeles typically range from $349 to $568. The lowest price found in the past 5 days was $342, on American Airlines."
+    },
+    {
+      "question": "What's the cheapest day of the week to fly from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "Based on deals KAYAK users found in the last 12 months, Tuesday is the cheapest day of the week to fly from New York John F Kennedy Intl Airport to Los Angeles. It’s 3% cheaper than the average day, while Sunday is the most expensive, with prices 18% higher."
+    },
+    {
+      "question": "What’s the cheapest month to fly from New York John F Kennedy Intl Airport to Los Angeles?",
+      "answer": "KAYAK internal proprietary data takes all prices for each month over the last 12 months for round-trip flights from New York John F Kennedy Intl Airport to Los Angeles, removes the top 0.1% to account for outliers and then takes the median of all values for each month. •January is the cheapest month to fly from New York John F Kennedy Intl Airport to Los Angeles at $338 round-trip. •December…"
     }
   ],
   "related_links": {
     "hotels": [
-      "string"
+      "https://www.kayak.com/Los-Angeles-Hotels.16078.hotel.ksp"
     ],
     "cars": [
-      "string"
+      "https://www.kayak.com/Cheap-Los-Angeles-Car-Rentals.16078.cars.ksp"
     ],
     "direct_routes": [
-      "string"
+      "https://www.kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Worldwide-000.direct.ksp",
+      "https://www.kayak.com/flight-routes/United-States-US0/New-York-John-F-Kennedy-Intl-JFK.direct.ksp",
+      "https://www.kayak.com/flight-routes/Los-Angeles-LAX/Worldwide-000.direct.ksp",
+      "https://www.kayak.com/flight-routes/United-States-US0/Los-Angeles-LAX.direct.ksp"
     ]
   },
-  "faqs": [
-    {
-      "question": "string",
-      "answer": "string"
-    }
-  ],
-  "error": "string",
+  "faqs": [],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -402,63 +576,139 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "location": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "heading": "string",
+  "location": "New York",
+  "url": "https://www.kayak.com/New-York-Hotels.15830.hotel.ksp",
+  "canonical_url": "https://www.kayak.com/New-York-Hotels.15830.hotel.ksp",
+  "heading": "New York hotels",
   "lowest_offer": {
-    "price": 0.0,
-    "currency": "USD",
-    "valid_from": "string"
+    "service": "Hotels in New York",
+    "low_price": "$310",
+    "currency": "USD"
   },
-  "seasonal_pricing": {},
-  "total_hotels": 0,
+  "seasonal_pricing": {
+    "low_season": "January",
+    "high_season": "October",
+    "average_price_weeknight": "$471",
+    "average_price_weekend_night": "$472"
+  },
+  "total_hotels": 33,
   "hotels": [
     {
-      "name": "string",
-      "url": "https://example.com/...",
-      "neighborhood": "string",
-      "star_rating": "string",
-      "review_score": "string",
-      "review_label": "string",
-      "review_count": "string",
-      "price": "string",
+      "name": "Hyatt Place New York/Chelsea",
+      "url": "https://www.kayak.com/New-York-Hotels-Hyatt-Place-New-York-Chelsea.7217408.ksp",
+      "neighborhood": "Chelsea",
+      "star_rating": "4",
+      "review_score": "8.1",
+      "review_label": "Very good",
+      "review_count": "10300",
+      "price": "$405+",
       "freebies": [
-        "string"
+        "Free Wi-Fi",
+        "Pet friendly",
+        "Spa"
       ],
-      "image_url": "https://example.com/...",
-      "telephone": "string",
-      "address": "string",
-      "geo": {
-        "latitude": 0.0,
-        "longitude": 0.0
-      },
-      "description": "string"
+      "image_url": "https://content.r9cdn.net/rimg/himg/88/f2/94/ice-7217408-90d365-505574.jpg?width=335&height=268&crop=true",
+      "telephone": "+1 555-0100",
+      "address": "140 West 24th Street",
+      "geo": {},
+      "description": "Luxurious Accommodations\\nHyatt Place New York Chelsea offers modern rooms with flat-screen TVs, private bathrooms, and air conditioning. Convenient Amenities\\nGuests can enjoy the on-property Restaurant and Bar, 24-hour fitness centre, business centre, and a 24-hour Market offering drinks and snacks. Prime Location\\nLocated just 3 km from the United Nations Headquarters and 7 km from the…"
+    },
+    {
+      "name": "Virgin Hotels New York City",
+      "url": "https://www.kayak.com/New-York-Hotels-Virgin-Hotels-New-York-City.1070572991.ksp",
+      "neighborhood": "Midtown",
+      "star_rating": "5",
+      "review_score": "7.9",
+      "review_label": "Good",
+      "review_count": "1248",
+      "price": "$482+",
+      "freebies": [
+        "Free Wi-Fi",
+        "Pool",
+        "Pet friendly",
+        "Spa"
+      ],
+      "image_url": "https://content.r9cdn.net/rimg/himg/81/11/6a/leonardo-1070572991-2554370-758760.jpg?width=335&height=268&crop=true",
+      "telephone": "+1 555-0100",
+      "address": "1227 Broadway",
+      "geo": {},
+      "description": "Luxurious Amenities and Features Virgin Hotels New York City offers a range of luxurious amenities including a fitness centre, garden, terrace, and an on-site restaurant. With free WiFi and room service, guests can enjoy a comfortable and convenient stay. Stunning Views and Comfortable Accommodation Guests can choose rooms with sea views and each room comes equipped with a safety deposit box. The…"
+    },
+    {
+      "name": "Element New York Times Square West",
+      "url": "https://www.kayak.com/New-York-Hotels-Element-New-York-Times-Square-West.351208.ksp",
+      "neighborhood": "Hell's Kitchen",
+      "star_rating": "3",
+      "review_score": "8.0",
+      "review_label": "Very good",
+      "review_count": "14825",
+      "price": "$395+",
+      "freebies": [
+        "Free Wi-Fi",
+        "Pet friendly",
+        "Spa"
+      ],
+      "image_url": "https://content.r9cdn.net/rimg/himg/08/85/92/leonardo-351208-698626-730136.jpg?width=335&height=268&crop=true",
+      "telephone": "+1 555-0100",
+      "address": "311 West 39th Street",
+      "geo": {},
+      "description": "Discover Element Times Square, a contemporary high-rise hotel in the heart of Manhattan offering 411 stylish studio accommodations designed for extended stays. Each room includes a fully equipped kitchen, plush Heavenly Beds by Westin, spa-like bathrooms, and eco-friendly Pharmacopia bath products. Start each morning with a complimentary hot breakfast and take advantage of on-site amenities…"
     }
   ],
   "popular_filters": [
     {
-      "title": "string",
-      "summary": "string"
+      "title": "Near Times Square",
+      "summary": "M Social Hotel New York Times Square, Luma Hotel - Times Square and 242 more"
+    },
+    {
+      "title": "Hotels with free cancellation",
+      "summary": "Explore hotel deals with free cancellation in the area"
+    },
+    {
+      "title": "Hotels with a pool",
+      "summary": "Virgin Hotels New York City, Hotel Indigo Lower East Side New York By IHG and 3 more"
     }
   ],
   "editorial_top_hotels": [
     {
-      "rank": "string",
-      "name": "string",
-      "price_range": "string",
-      "address": "string",
-      "summary": "string",
-      "url": "https://example.com/..."
+      "rank": "Rank #1",
+      "name": "The Plaza Hotel",
+      "price_range": "$1,022-$10,419/night",
+      "address": "768 Fifth Avenue",
+      "summary": "Located on the southern edge of Central Park, this iconic New York City landmark has been welcoming families for more than a century. With 280 spacious French-inspired rooms, elegant decor, and a host of family-friendly amenities, including a kids’ menu and a toy-filled welcome basket, The Plaza is the perfect choice for families looking for luxury and convenience.",
+      "url": "https://www.kayak.com/New-York-Hotels-The-Plaza-Hotel.135506.ksp"
+    },
+    {
+      "rank": "Rank #2",
+      "name": "The Langham, New York, Fifth Avenue",
+      "price_range": "$74-$9,413/night",
+      "address": "400 Fifth Avenue",
+      "summary": "Located in Midtown, The Langham, New York, Fifth Avenue offers spacious family rooms and suites, creating a comfortable home-away-from-home experience. The hotel regularly offers kid-friendly packages that include colorful tents set up in the rooms, welcome gifts, and a family-friendly movie night. Adults can enjoy Italian cuisine at Ai Fiori or work out in the well-equipped fitness center. The…",
+      "url": "https://www.kayak.com/New-York-Hotels-The-Langham-New-York-Fifth-Avenue.341920.ksp"
+    },
+    {
+      "rank": "Rank #3",
+      "name": "The St. Regis New York",
+      "price_range": "$715-$11,733/night",
+      "address": "Two East 55th St",
+      "summary": "If you’re looking for the ultimate luxury experience in New York City, look no further than the St. Regis. This historic Midtown icon offers opulent rooms and suites with Waterford crystal chandeliers, sumptuous fabrics, crown moldings, and breathtaking city views. Amenities include butler services, a luxury house car, and a concierge team working as hard as possible to ensure your stay is…",
+      "url": "https://www.kayak.com/New-York-Hotels-The-St-Regis-New-York.342001.ksp"
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "Where to stay in New York?",
+      "answer": "We've recorded a higher demand for hotels in <a href=\"/New-York-Hotels_Manhattan.N218452.15830.hotel.ksp\">Manhattan</a>, <a href=\"/New-York-Hotels_Midtown.N210988.15830.hotel.ksp\">Midtown</a>, and close to <a href=\"/New-York-Hotels_Times-Square.L5515.15830.hotel.ksp\">Times Square</a>."
+    },
+    {
+      "question": "What are the best hotels near Times Square?",
+      "answer": "<a href=\"/New-York-Hotels-M-Social-Hotel-New-York-Times-Square.31662.ksp\">M Social Hotel New York Times Square</a>, <a href=\"/New-York-Hotels-Luma-Hotel---Times-Square.2677614.ksp\">Luma Hotel - Times Square</a> and <a href=\"/New-York-Hotels-Club-Quarters-Hotel-Midtown.35660.ksp\">Club Quarters Hotel Times Square - Midtown, New York</a> are very popular with users who want to stay within walking…"
+    },
+    {
+      "question": "How do I find a good hotel in the Times Square area?",
+      "answer": "The Times Square area offers a wide range of hotels, like the <a href=\"https://www.kayak.com/New-York-Hotels-Hyatt-Centric-Times-Square-New-York.561844.ksp\">Hyatt Centric Times Square New York</a>, which is a 4-star hotel in a great location with views of Times Square and Rockefeller Center. Similarly, The <a…"
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -503,67 +753,190 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "name": "string",
-  "url": "https://example.com/...",
-  "canonical_url": "https://example.com/...",
-  "star_rating": "string",
-  "address": "string",
-  "telephone": "string",
-  "price_range": "string",
-  "geo": {
-    "latitude": 0.0,
-    "longitude": 0.0
-  },
-  "description": "string",
+  "name": "Hyatt Place New York/Chelsea",
+  "url": "https://www.kayak.com/New-York-Hotels-Hyatt-Place-New-York-Chelsea.7217408.ksp",
+  "canonical_url": "https://www.kayak.com/New-York-Hotels-Hyatt-Place-New-York-Chelsea.7217408.ksp",
+  "star_rating": "4 stars",
+  "address": "140 West 24th Street, New York, NY 10011",
+  "telephone": "+1 555-0100",
+  "price_range": "$127 per night (Latest starting price for this hotel)",
+  "geo": {},
+  "description": "Luxurious Accommodations\\nHyatt Place New York Chelsea offers modern rooms with flat-screen TVs, private bathrooms, and air conditioning. Convenient Amenities\\nGuests can enjoy the on-property Restaurant and Bar, 24-hour fitness centre, business centre, and a 24-hour Market offering drinks and snacks. Prime Location\\nLocated just 3 km from the United Nations Headquarters and 7 km from the…",
   "photos": [
-    "string"
-  ],
-  "room_deals": [
-    {}
-  ],
-  "structured_rooms": [
-    {}
-  ],
-  "amenities_count": 0,
-  "amenities": [
-    "string"
-  ],
-  "reviews_summary": {
-    "score": "string",
-    "label": "string",
-    "total_ratings": "string",
-    "rating_breakdown": {},
-    "ai_summary": "string",
-    "category_scores": {}
-  },
-  "reviews": [
-    {}
-  ],
-  "nearby_attractions": [
     {
-      "name": "string",
-      "distance": "string"
+      "@type": "ImageObject",
+      "contentUrl": "https://content.r9cdn.net/rimg/himg/88/f2/94/ice-7217408-90d365-505574.jpg?width=500&height=350&crop=true&caller=HotelDetailsPage",
+      "description": "Hyatt Place New York/Chelsea - New York - Bedroom"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.r9cdn.net/rimg/himg/49/3b/18/ice-7217408-4ee0fc-628781.jpg?width=500&height=350&crop=true&caller=HotelDetailsPage",
+      "description": "Hyatt Place New York/Chelsea - New York"
+    },
+    {
+      "@type": "ImageObject",
+      "contentUrl": "https://content.r9cdn.net/rimg/himg/a8/36/38/ice-7217408-0090cd-813443.jpg?width=500&height=350&crop=true&caller=HotelDetailsPage",
+      "description": "Hyatt Place New York/Chelsea - New York"
     }
   ],
+  "room_deals": [
+    {
+      "room_name": "Double room",
+      "price": 126.96,
+      "currency": "USD",
+      "availability": "InStock"
+    },
+    {
+      "room_name": "King room",
+      "price": 175.97,
+      "currency": "USD",
+      "availability": "InStock"
+    },
+    {
+      "room_name": "Standard room",
+      "price": 203,
+      "currency": "USD",
+      "availability": "InStock"
+    }
+  ],
+  "structured_rooms": [
+    {
+      "room_name": "Double room",
+      "price": 126.96,
+      "currency": "USD",
+      "availability": "InStock"
+    },
+    {
+      "room_name": "King room",
+      "price": 175.97,
+      "currency": "USD",
+      "availability": "InStock"
+    },
+    {
+      "room_name": "Standard room",
+      "price": 203,
+      "currency": "USD",
+      "availability": "InStock"
+    }
+  ],
+  "amenities_count": 10,
+  "amenities": [
+    "Fitness center",
+    "Restaurant",
+    "Bar/Lounge",
+    "Free Wi-Fi",
+    "Tea/coffee maker"
+  ],
+  "reviews_summary": {
+    "score": "8.1",
+    "rating_label": "Very good",
+    "total_ratings": "10300 verified ratings",
+    "rating_breakdown": {
+      "Wonderful": "4114",
+      "Very good": "2819",
+      "Good": "1541",
+      "Okay": "651",
+      "Fair": "463",
+      "Mediocre": "255",
+      "Poor": "456"
+    },
+    "ai_summary": "Guests consistently praised the hotel's central location, proximity to major attractions and public transport, and the impressive city views from many rooms. Friendly and helpful staff were frequently highlighted as a positive aspect. However, many guests found the rooms to be very small, especially for the price, and several reviews mentioned issues with the elevators, including long wait times…",
+    "category_scores": {
+      "Location": "10",
+      "Service": "9.0",
+      "Elevators": "1.5",
+      "Breakfast": "1.0",
+      "Room Size": "0.5",
+      "/10": "8"
+    }
+  },
+  "reviews": [
+    {
+      "author": "Courtney",
+      "rating": 80,
+      "best_rating": 100,
+      "review_body": "This was the perfect location. Right near the F train so easy to get around. Everyone was very nice. The hotel was not bad by any means and we got a great deal to stay there. We even requested the top floor (45th!) and it was perfect. I would say the only downside was the bed was very short. I am 5'4\" and once I laid my head on the pillow, my toes were hanging off the bed. But besides that it was…"
+    },
+    {
+      "author": "Kashiup Pravin",
+      "rating": 80,
+      "best_rating": 100,
+      "review_body": "Central to everything"
+    },
+    {
+      "author": "Frank",
+      "rating": 60,
+      "best_rating": 100,
+      "review_body": "Good location, bad breakfast"
+    }
+  ],
+  "nearby_attractions": [],
   "attractions_geo": [
-    {}
+    {
+      "name": "Koreatown",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.747720691787386,
+        "longitude": -73.98766305291747
+      }
+    },
+    {
+      "name": "Madison Square Garden",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.75027982321253,
+        "longitude": -73.99283619867248
+      }
+    },
+    {
+      "name": "Empire State Building",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.74855,
+        "longitude": -73.98574
+      }
+    }
   ],
   "policies": {},
-  "location_facts": {},
-  "seasonal_pricing": {},
+  "location_facts": {
+    "distance_to_city_center": "0.9 mi",
+    "nearest_airport": "New York LaGuardia",
+    "distance_to_airport": "6.7 mi"
+  },
+  "seasonal_pricing": {
+    "low_season": "February",
+    "high_season": "December",
+    "average_price_weeknight": "$403",
+    "average_price_weekend_night": "$346"
+  },
   "nearby_hotels": [
     {
-      "name": "string",
-      "url": "https://example.com/..."
+      "name": "Motto by Hilton New York City Chelsea",
+      "url": "https://www.kayak.com/New-York-Hotels-Motto-by-Hilton-New-York-City-Chelsea.7755294.ksp"
+    },
+    {
+      "name": "Hampton Inn Manhattan-Chelsea",
+      "url": "https://www.kayak.com/New-York-Hotels-Hampton-Inn-Manhattan-Chelsea.64800.ksp"
+    },
+    {
+      "name": "Renaissance New York Chelsea Hotel",
+      "url": "https://www.kayak.com/New-York-Hotels-Renaissance-New-York-Chelsea-Hotel.4255044.ksp"
     }
   ],
   "faqs": [
     {
-      "question": "string",
-      "answer": "string"
+      "question": "Where is Hyatt Place New York/Chelsea located?",
+      "answer": "Hyatt Place New York/Chelsea is located at 140 West 24th Street in Chelsea, 0.9 miles from the center of New York. Koreatown is the closest landmark to Hyatt Place New York/Chelsea."
+    },
+    {
+      "question": "When is check-in time and check-out time at Hyatt Place New York/Chelsea?",
+      "answer": "Check-in time is 3:00 PM and check-out time is 12:00 PM at Hyatt Place New York/Chelsea."
+    },
+    {
+      "question": "Does Hyatt Place New York/Chelsea offer free Wi-Fi?",
+      "answer": "Yes, Hyatt Place New York/Chelsea offers free Wi-Fi."
     }
   ],
-  "error": "string",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
