@@ -2,17 +2,17 @@
 
 Scrape Kayak with a JSON API. This repo has working Python examples for DataGuru's Kayak scraper APIs: Kayak Car Rentals, Kayak Flight Details, Kayak Flight Search, Kayak Stays Search and Kayak Stay Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.02 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Kayak APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Kayak Car Rentals](#kayak-car-rentals) | Scrape car rental deals, vehicle class comparisons, agency reviews, and branches from Kayak. | $0.02 | [https://dataguru.cc/apis/kayak-cars/](https://dataguru.cc/apis/kayak-cars/) |
-| [Kayak Flight Details](#kayak-flight-details) | Retrieve route details, direct carriers, airline deals, layover insights, and contacts from Kayak. | $0.02 | [https://dataguru.cc/apis/kayak-flight-details/](https://dataguru.cc/apis/kayak-flight-details/) |
-| [Kayak Flight Search](#kayak-flight-search) | Search flight routes, deals, prices, trends, and schedules on Kayak. | $0.02 | [https://dataguru.cc/apis/kayak-flights-search/](https://dataguru.cc/apis/kayak-flights-search/) |
-| [Kayak Stays Search](#kayak-stays-search) | Search hotels and stays, nightly rates, ratings, filters, and seasonal prices on Kayak. | $0.02 | [https://dataguru.cc/apis/kayak-stays-search/](https://dataguru.cc/apis/kayak-stays-search/) |
-| [Kayak Stay Details](#kayak-stay-details) | Retrieve hotel rooms, amenities, guest reviews, nearby attractions, and policies from Kayak. | $0.02 | [https://dataguru.cc/apis/kayak-stay-details/](https://dataguru.cc/apis/kayak-stay-details/) |
+| [Kayak Car Rentals](#kayak-car-rentals) | Scrape car rental deals, vehicle class comparisons, agency reviews, and branches from Kayak. | $0.0009 | [https://dataguru.cc/apis/kayak-cars/](https://dataguru.cc/apis/kayak-cars/) |
+| [Kayak Flight Details](#kayak-flight-details) | Retrieve route details, direct carriers, airline deals, layover insights, and contacts from Kayak. | $0.0006 | [https://dataguru.cc/apis/kayak-flight-details/](https://dataguru.cc/apis/kayak-flight-details/) |
+| [Kayak Flight Search](#kayak-flight-search) | Search flight routes, deals, prices, trends, and schedules on Kayak. | $0.0006 | [https://dataguru.cc/apis/kayak-flights-search/](https://dataguru.cc/apis/kayak-flights-search/) |
+| [Kayak Stays Search](#kayak-stays-search) | Search hotels and stays, nightly rates, ratings, filters, and seasonal prices on Kayak. | $0.0007 | [https://dataguru.cc/apis/kayak-stays-search/](https://dataguru.cc/apis/kayak-stays-search/) |
+| [Kayak Stay Details](#kayak-stay-details) | Retrieve hotel rooms, amenities, guest reviews, nearby attractions, and policies from Kayak. | $0.0006 | [https://dataguru.cc/apis/kayak-stay-details/](https://dataguru.cc/apis/kayak-stay-details/) |
 
 ## Quick start
 
@@ -47,7 +47,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Scrape car rental deals, vehicle class comparisons, agency reviews, and branches from Kayak.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/cars`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0009 per successful request ($0.90 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-cars/
 - Documentation: https://dataguru.cc/documentation/kayak-cars/
@@ -268,7 +268,7 @@ Values are type placeholders from the API's published schema, not real data.
 Retrieve route details, direct carriers, airline deals, layover insights, and contacts from Kayak.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/flights/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-flight-details/
 - Documentation: https://dataguru.cc/documentation/kayak-flight-details/
@@ -412,7 +412,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search flight routes, deals, prices, trends, and schedules on Kayak.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/flights/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-flights-search/
 - Documentation: https://dataguru.cc/documentation/kayak-flights-search/
@@ -552,7 +552,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search hotels and stays, nightly rates, ratings, filters, and seasonal prices on Kayak.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/search`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0007 per successful request ($0.70 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-stays-search/
 - Documentation: https://dataguru.cc/documentation/kayak-stays-search/
@@ -727,7 +727,7 @@ Values are type placeholders from the API's published schema, not real data.
 Retrieve hotel rooms, amenities, guest reviews, nearby attractions, and policies from Kayak.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/details`
-- Price: $0.02 per successful request ($20.00 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-stay-details/
 - Documentation: https://dataguru.cc/documentation/kayak-stay-details/

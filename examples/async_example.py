@@ -1,11 +1,11 @@
 """Kayak scraper API: asyncio + httpx example.
 
 Runs DataGuru's Kayak APIs and prints the JSON they return:
-  - Kayak Car Rentals: $0.02 per successful request ($20.00 per 1,000)
-  - Kayak Flight Details: $0.02 per successful request ($20.00 per 1,000)
-  - Kayak Flight Search: $0.02 per successful request ($20.00 per 1,000)
-  - Kayak Stays Search: $0.02 per successful request ($20.00 per 1,000)
-  - Kayak Stay Details: $0.02 per successful request ($20.00 per 1,000)
+  - Kayak Car Rentals: $0.0009 per successful request ($0.90 per 1,000)
+  - Kayak Flight Details: $0.0006 per successful request ($0.60 per 1,000)
+  - Kayak Flight Search: $0.0006 per successful request ($0.60 per 1,000)
+  - Kayak Stays Search: $0.0007 per successful request ($0.70 per 1,000)
+  - Kayak Stay Details: $0.0006 per successful request ($0.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
