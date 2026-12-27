@@ -48,7 +48,7 @@ Scrape car rental deals, vehicle class comparisons, agency reviews, and branches
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/cars`
 - Price: $0.0009 per successful request ($0.90 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-cars/
 - Documentation: https://dataguru.cc/documentation/kayak-cars/
 
@@ -269,7 +269,7 @@ Retrieve route details, direct carriers, airline deals, layover insights, and co
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/flights/details`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-flight-details/
 - Documentation: https://dataguru.cc/documentation/kayak-flight-details/
 
@@ -413,7 +413,7 @@ Search flight routes, deals, prices, trends, and schedules on Kayak.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/flights/search`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-flights-search/
 - Documentation: https://dataguru.cc/documentation/kayak-flights-search/
 
@@ -553,7 +553,7 @@ Search hotels and stays, nightly rates, ratings, filters, and seasonal prices on
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/search`
 - Price: $0.0007 per successful request ($0.70 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-stays-search/
 - Documentation: https://dataguru.cc/documentation/kayak-stays-search/
 
@@ -728,7 +728,7 @@ Retrieve hotel rooms, amenities, guest reviews, nearby attractions, and policies
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/kayak/stays/details`
 - Price: $0.0006 per successful request ($0.60 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/kayak-stay-details/
 - Documentation: https://dataguru.cc/documentation/kayak-stay-details/
 
